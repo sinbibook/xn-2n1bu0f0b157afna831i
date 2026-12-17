@@ -944,6 +944,7 @@
   display: block;
   font-family: var(--font-ko-main), arial, helvetica, 'Malgun Gothic', dotum, sans-serif;
 }
+/* 시설명 — 한글 메인폰트 (2026-12-14, 예전엔 영문 메인폰트) */
 .main_special .swiper-slide .txt_box strong {
   font-size: 26px;
   line-height: 1.15;
@@ -951,7 +952,7 @@
   font-weight: 400;
   display: block;
   color: #444;
-  font-family: var(--font-en-main), 'Times New Roman', serif;
+  font-family: var(--font-ko-main), sans-serif;
 }
 .main_special .swiper-slide .txt_box p {
   font-size: 15px;

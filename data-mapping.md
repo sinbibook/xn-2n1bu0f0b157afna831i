@@ -387,6 +387,7 @@ gallery : title = 'Preview'        / description = 빈 값
 | `data-*` 속성                      | 소스                                           | 비고                                      |
 | ---------------------------------- | ---------------------------------------------- | ----------------------------------------- |
 | `data-index-hero-slides`           | `hero.images[isSelected]`                      | 배경 `div` 슬라이드                       |
+| `data-index-hero-title`            | `hero.title` (「메인 소개 섹션 > 섹션 타이틀」) | `Welcome to` 아래 큰 줄. 비면 영문 숙소명 (2026-12-14) |
 | `data-index-hero-description`      | `hero.description`                             | 폴백 없음 · **비어도 요소를 안 숨긴다**   |
 | `data-index-hero-video-wrap` / `-video` | `signature.videos[isSelected][0]` (`mediaType==='video'` 게이트) | `.vimeoWrap` 인트로 영상 밴드, 아래 상세 참고 |
 | `data-index-special-description`   | — (하드코딩)                                   | `{숙소명}의 부대시설과 특장점을…`         |
